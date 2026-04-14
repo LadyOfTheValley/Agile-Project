@@ -1,7 +1,16 @@
 import 'package:flutter/material.dart';
+import '../screens/login.dart';
+import '../screens/signup.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(MaterialApp(
+    initialRoute: "/login",
+    routes: {
+      "/login": (context) => LoginScreen(),
+      "/signup": (context) => SignupScreen(),
+      "/home": (context) => Scaffold(body: Center(child: Text("Home Screen"))),
+    },
+  ));  
 }
 
 class MyApp extends StatelessWidget {
